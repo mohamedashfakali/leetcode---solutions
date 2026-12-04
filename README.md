@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0097-interleaving-string](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0097-interleaving-string) |
 | [0125-valid-palindrome](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0125-valid-palindrome) |
 | [0139-word-break](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0140-word-break-ii) |
 | [0151-reverse-words-in-a-string](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0165-compare-version-numbers](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0165-compare-version-numbers) |
 | [0242-valid-anagram](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0242-valid-anagram) |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0120-triangle](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0139-word-break](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0140-word-break-ii) |
 | [0198-house-robber](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0198-house-robber) |
 | [0322-coin-change](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0322-coin-change) |
 | [0509-fibonacci-number](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0509-fibonacci-number) |
@@ -113,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0134-gas-station](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0134-gas-station) |
 | [0139-word-break](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0140-word-break-ii) |
 | [0198-house-robber](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0204-count-primes) |
@@ -180,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0013-roman-to-integer) |
 | [0073-set-matrix-zeroes](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0073-set-matrix-zeroes) |
 | [0139-word-break](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0140-word-break-ii) |
 | [0141-linked-list-cycle](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0141-linked-list-cycle) |
 | [0146-lru-cache](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0146-lru-cache) |
 | [0202-happy-number](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0202-happy-number) |
@@ -198,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0014-longest-common-prefix) |
 | [0139-word-break](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0140-word-break-ii) |
 ## Sorting
 |  |
 | ------- |
@@ -280,6 +285,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0077-combinations](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0079-word-search) |
+| [0140-word-break-ii](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0140-word-break-ii) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -380,6 +386,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0139-word-break](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0140-word-break-ii) |
 | [0509-fibonacci-number](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0509-fibonacci-number) |
 ## Monotonic Stack
 |  |
