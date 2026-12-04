@@ -122,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0238-product-of-array-except-self) |
 | [0322-coin-change](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0322-coin-change) |
+| [0407-trapping-rain-water-ii](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0407-trapping-rain-water-ii) |
 | [0682-baseball-game](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0682-baseball-game) |
 | [0724-find-pivot-index](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0739-daily-temperatures) |
@@ -258,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0073-set-matrix-zeroes) |
 | [0079-word-search](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0200-number-of-islands) |
+| [0407-trapping-rain-water-ii](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0407-trapping-rain-water-ii) |
 | [0867-transpose-matrix](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0867-transpose-matrix) |
 | [1260-shift-2d-grid](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/1260-shift-2d-grid) |
 | [1572-matrix-diagonal-sum](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/1572-matrix-diagonal-sum) |
@@ -341,6 +343,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0200-number-of-islands](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0200-number-of-islands) |
 | [0322-coin-change](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0322-coin-change) |
+| [0407-trapping-rain-water-ii](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0407-trapping-rain-water-ii) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -416,6 +419,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0355-design-twitter](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0355-design-twitter) |
+| [0407-trapping-rain-water-ii](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0407-trapping-rain-water-ii) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Doubly-Linked List
 |  |
