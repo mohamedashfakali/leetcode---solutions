@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0509-fibonacci-number) |
 | [0633-sum-of-square-numbers](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0633-sum-of-square-numbers) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+| [1447-simplified-fractions](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/1447-simplified-fractions) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/3658-gcd-of-odd-and-even-sums) |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0438-find-all-anagrams-in-a-string](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0709-to-lower-case](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0709-to-lower-case) |
 | [1108-defanging-an-ip-address](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/1108-defanging-an-ip-address) |
+| [1447-simplified-fractions](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/1447-simplified-fractions) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2288-apply-discount-to-prices](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/2288-apply-discount-to-prices) |
@@ -334,6 +336,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0204-count-primes) |
+| [1447-simplified-fractions](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/1447-simplified-fractions) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Prefix Sum
@@ -395,4 +398,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1447-simplified-fractions](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/1447-simplified-fractions) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1447-simplified-fractions](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/1447-simplified-fractions) |
 <!---LeetCode Topics End-->
