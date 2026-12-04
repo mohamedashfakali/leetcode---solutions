@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1108-defanging-an-ip-address](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/1108-defanging-an-ip-address) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2288-apply-discount-to-prices](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/2288-apply-discount-to-prices) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/3499-maximize-active-section-with-trade-i) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/3501-maximize-active-section-with-trade-ii) |
 | [3884-first-matching-character-from-both-ends](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/3884-first-matching-character-from-both-ends) |
