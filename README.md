@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0412-fizz-buzz) |
 | [0420-strong-password-checker](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0420-strong-password-checker) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0451-sort-characters-by-frequency](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0451-sort-characters-by-frequency) |
 | [0551-student-attendance-record-i](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0551-student-attendance-record-i) |
 | [0709-to-lower-case](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0709-to-lower-case) |
 | [1108-defanging-an-ip-address](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/1108-defanging-an-ip-address) |
@@ -196,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0389-find-the-difference) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0451-sort-characters-by-frequency](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0451-sort-characters-by-frequency) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1748-sum-of-unique-elements](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/1748-sum-of-unique-elements) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
@@ -215,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0389-find-the-difference) |
+| [0451-sort-characters-by-frequency](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0451-sort-characters-by-frequency) |
 | [0905-sort-array-by-parity](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/1051-height-checker) |
@@ -382,6 +385,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0387-first-unique-character-in-a-string) |
+| [0451-sort-characters-by-frequency](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0451-sort-characters-by-frequency) |
 | [1748-sum-of-unique-elements](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/1748-sum-of-unique-elements) |
 ## Sliding Window
 |  |
@@ -423,6 +427,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0355-design-twitter](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0355-design-twitter) |
 | [0407-trapping-rain-water-ii](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0407-trapping-rain-water-ii) |
 | [0420-strong-password-checker](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0420-strong-password-checker) |
+| [0451-sort-characters-by-frequency](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0451-sort-characters-by-frequency) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Doubly-Linked List
 |  |
@@ -465,4 +470,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0139-word-break](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0139-word-break) |
+## Bucket Sort
+|  |
+| ------- |
+| [0451-sort-characters-by-frequency](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0451-sort-characters-by-frequency) |
 <!---LeetCode Topics End-->
