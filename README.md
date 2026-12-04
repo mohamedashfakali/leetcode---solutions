@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0048-rotate-image) |
 | [0062-unique-paths](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0066-plus-one) |
+| [0067-add-binary](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0069-sqrtx) |
 | [0096-unique-binary-search-trees](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0096-unique-binary-search-trees) |
 | [0202-happy-number](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0202-happy-number) |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0020-valid-parentheses) |
 | [0058-length-of-last-word](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0058-length-of-last-word) |
+| [0067-add-binary](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0067-add-binary) |
 | [0079-word-search](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0079-word-search) |
 | [0097-interleaving-string](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0097-interleaving-string) |
 | [0125-valid-palindrome](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0125-valid-palindrome) |
@@ -274,6 +276,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0054-spiral-matrix) |
+| [0067-add-binary](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0067-add-binary) |
 | [0412-fizz-buzz](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0412-fizz-buzz) |
 | [0682-baseball-game](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0682-baseball-game) |
 | [0867-transpose-matrix](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0867-transpose-matrix) |
@@ -297,6 +300,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0067-add-binary) |
 | [0078-subsets](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0078-subsets) |
 | [0231-power-of-two](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0342-power-of-four) |
