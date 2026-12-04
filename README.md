@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0389-find-the-difference) |
 | [0412-fizz-buzz](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0412-fizz-buzz) |
+| [0420-strong-password-checker](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0420-strong-password-checker) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0551-student-attendance-record-i](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0551-student-attendance-record-i) |
 | [0709-to-lower-case](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0709-to-lower-case) |
@@ -177,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0011-container-with-most-water) |
 | [0055-jump-game](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0055-jump-game) |
 | [0134-gas-station](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0134-gas-station) |
+| [0420-strong-password-checker](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0420-strong-password-checker) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 ## Hash Table
 |  |
@@ -420,6 +422,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0355-design-twitter](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0355-design-twitter) |
 | [0407-trapping-rain-water-ii](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0407-trapping-rain-water-ii) |
+| [0420-strong-password-checker](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/0420-strong-password-checker) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/mohamedashfakali/leetcode---solutions/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Doubly-Linked List
 |  |
